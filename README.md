@@ -133,7 +133,7 @@ Adaptive-Churn-Analytics/
 ### 1. Clone the repository
 
 ```bash
-git clone <[https://github.com/timestarsomji/Adaptive-Churn-Analytics.git](https://github.com/timestarsomji/Adaptive-Churn-Analytics.git)>
+git clone https://github.com/timestarsomji/Adaptive-Churn-Analytics.git
 ```
 
 ### 2. Navigate to the project folder
