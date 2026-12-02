@@ -130,55 +130,59 @@ Adaptive-Churn-Analytics/
 
 ## Installation and Setup
 
-### 1. Clone the repository
+Follow these steps to run Adaptive Churn Analytics on your local machine.
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/timestarsomji/Adaptive-Churn-Analytics.git
 ```
 
-### 2. Navigate to the project folder
+### 2. Navigate to the Project Directory
 
 ```bash
 cd Adaptive-Churn-Analytics
 ```
 
-### 3. Create a virtual environment
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 4. Activate the environment
+### 4. Activate the Virtual Environment
 
-Windows PowerShell:
+**Windows PowerShell:**
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-Windows Command Prompt:
+**Windows Command Prompt:**
 
 ```cmd
 .venv\Scripts\activate.bat
 ```
 
-### 5. Install dependencies
+### 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 6. Run the Streamlit dashboard
+### 6. Run the Streamlit Dashboard
 
 ```bash
 streamlit run app.py
 ```
 
-Open the local URL displayed in the terminal, usually:
+After running the command, open the local URL displayed in your terminal:
 
-```text
-http://localhost:8501
-```
+**http://localhost:8501**
+
+### Important Note
+
+The original dataset and generated CSV files are not included in this public repository. Make sure the required dataset and processed files are available in their expected locations before running the dashboard.
 
 ## Dashboard Modules
 
