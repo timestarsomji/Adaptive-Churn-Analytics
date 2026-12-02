@@ -1,0 +1,52 @@
+Feature,SHAP_Value,Absolute_Impact
+numeric__contract_stability_score,0.41990903,0.41990903
+categorical__InternetService_Fiber optic,-0.29960096,0.29960096
+categorical__PaperlessBilling_No,-0.21667148,0.21667148
+categorical__OnlineSecurity_No,0.18744156,0.18744156
+categorical__InternetService_DSL,-0.14611264,0.14611264
+categorical__PaymentMethod_Electronic check,-0.13505383,0.13505383
+numeric__is_month_to_month,0.12825894,0.12825894
+categorical__MultipleLines_No,-0.102761365,0.102761365
+numeric__MonthlyCharges,-0.080973975,0.080973975
+categorical__TechSupport_No,0.08032304,0.08032304
+categorical__OnlineBackup_No,-0.07979321,0.07979321
+numeric__tenure_risk_score,0.07087416,0.07087416
+numeric__TotalCharges,-0.060374208,0.060374208
+categorical__PaymentMethod_Mailed check,-0.048815545,0.048815545
+numeric__SeniorCitizen,-0.04577232,0.04577232
+categorical__StreamingTV_No,-0.042940773,0.042940773
+categorical__PaperlessBilling_Yes,-0.04242842,0.04242842
+categorical__Partner_No,0.04001688,0.04001688
+categorical__StreamingTV_Yes,-0.03545607,0.03545607
+categorical__StreamingMovies_Yes,-0.03246432,0.03246432
+categorical__PhoneService_No,-0.026568772,0.026568772
+numeric__service_adoption_count,0.023842536,0.023842536
+numeric__tenure,0.022362096,0.022362096
+categorical__StreamingMovies_No,-0.021688854,0.021688854
+categorical__MultipleLines_Yes,-0.019093156,0.019093156
+categorical__Contract_One year,-0.018515885,0.018515885
+categorical__gender_Female,-0.018458758,0.018458758
+categorical__Dependents_No,0.018274806,0.018274806
+categorical__InternetService_No,0.017220989,0.017220989
+categorical__Dependents_Yes,0.010184393,0.010184393
+categorical__Contract_Month-to-month,0.0072359457,0.0072359457
+categorical__Contract_Two year,0.0068475264,0.0068475264
+categorical__OnlineBackup_Yes,-0.0065056696,0.0065056696
+numeric__service_adoption_score,0.006416803,0.006416803
+categorical__PaymentMethod_Bank transfer (automatic),0.00634875,0.00634875
+categorical__TechSupport_Yes,0.0044107568,0.0044107568
+categorical__PhoneService_Yes,-0.00400752,0.00400752
+categorical__OnlineSecurity_Yes,0.003818717,0.003818717
+categorical__PaymentMethod_Credit card (automatic),-0.0036194813,0.0036194813
+categorical__DeviceProtection_Yes,-0.0021296777,0.0021296777
+categorical__OnlineSecurity_No internet service,0.0005707735,0.0005707735
+categorical__Partner_Yes,0.0004552544,0.0004552544
+categorical__gender_Male,0.00036402064,0.00036402064
+categorical__DeviceProtection_No,0.00014547183,0.00014547183
+numeric__is_new_customer,0.0,0.0
+categorical__OnlineBackup_No internet service,0.0,0.0
+categorical__MultipleLines_No phone service,0.0,0.0
+categorical__TechSupport_No internet service,0.0,0.0
+categorical__DeviceProtection_No internet service,0.0,0.0
+categorical__StreamingMovies_No internet service,0.0,0.0
+categorical__StreamingTV_No internet service,0.0,0.0

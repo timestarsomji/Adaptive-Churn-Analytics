@@ -1,0 +1,4 @@
+RiskCategory,CustomerCount,AverageChurnProbability,ActualChurnRate
+Low Risk,682,9.876092,6.158357771260997
+Medium Risk,281,45.77767,28.11387900355872
+High Risk,446,78.28392,56.72645739910314

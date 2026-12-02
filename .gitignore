@@ -43,3 +43,6 @@ dataset/
 
 # Generated customer-level and analytical CSV files
 reports/*.csv
+# Allow original data in the deployment package
+!deployment/dataset/
+!deployment/dataset/**

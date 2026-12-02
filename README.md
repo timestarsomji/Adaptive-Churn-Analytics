@@ -67,6 +67,17 @@ The project uses the Telco Customer Churn dataset.
 
 The dataset contains customer information, service subscriptions, contract details, billing information, and churn status.
 
+### Dataset Source and Attribution
+
+The original dataset is sourced from Kaggle:
+
+https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+
+Credit: IBM Sample Data Sets / original dataset contributors, as identified by the Kaggle dataset listing.
+
+Processed datasets and analytical files are generated as part of this project. Users should review the original dataset's applicable terms and permissions before redistributing or reusing the data.
+
+
 ## Feature Engineering
 
 Six additional features are created:
@@ -110,6 +121,24 @@ Adaptive-Churn-Analytics/
 │   ├── individual_customer_shap.csv
 │   ├── customer_segment_profiles.csv
 │   └── risk_category_performance.csv
+│
+├── deployment/
+│   ├── app.py
+│   ├── requirements.txt
+│   ├── dataset/
+│   │   ├── WA_Fn-UseC_-Telco-Customer-Churn.csv
+│   │   ├── cleaned_telco_churn.csv
+│   │   ├── engineered_telco_churn.csv
+│   │   ├── segmented_telco_churn.csv
+│   │   ├── customer_risk_scores.csv
+│   │   └── test_data.csv
+│   ├── models/
+│   │   └── best_churn_model.joblib
+│   └── reports/
+│       ├── charts/
+│       ├── model_comparison.csv
+│       ├── shap_feature_importance.csv
+│       └── other analytical reports
 │
 ├── src/
 │
@@ -167,22 +196,22 @@ python -m venv .venv
 ### 5. Install Dependencies
 
 ```bash
-pip install -r requirements.txt
+pip install -r deployment/requirements.txt
 ```
 
-### 6. Run the Streamlit Dashboard
+### 6. Run the Dashboard
 
 ```bash
-streamlit run app.py
+streamlit run deployment/app.py
 ```
 
-After running the command, open the local URL displayed in your terminal:
-
-**http://localhost:8501**
+After running the command, open the local URL displayed in your terminal.
 
 ### Important Note
 
-The original dataset and generated CSV files are not included in this public repository. Make sure the required dataset and processed files are available in their expected locations before running the dashboard.
+The `deployment/` directory contains the application, trained model, required dataset files, analytical reports, and visualization charts needed to run the deployment version.
+
+The original dataset is credited in the Dataset section. Users should review its applicable terms and permissions before redistributing or reusing it.
 
 ## Dashboard Modules
 
@@ -222,7 +251,6 @@ These thresholds are used for dashboard categorization and are not universal bus
 - Automated retention campaign recommendations
 - Model monitoring and periodic retraining
 - Probability calibration
-- Cloud deployment
 - Integration with CRM platforms
 
 ## Disclaimer

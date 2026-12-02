@@ -1,0 +1,52 @@
+Feature,Mean_SHAP_Importance
+numeric__contract_stability_score,0.6471693
+numeric__tenure,0.37934965
+numeric__MonthlyCharges,0.29744956
+numeric__TotalCharges,0.2604336
+categorical__OnlineSecurity_No,0.24399605
+categorical__InternetService_Fiber optic,0.20855711
+numeric__is_month_to_month,0.196663
+categorical__TechSupport_No,0.17510378
+categorical__PaymentMethod_Electronic check,0.16528535
+categorical__MultipleLines_No,0.122537464
+categorical__PaperlessBilling_No,0.09780161
+categorical__OnlineBackup_No,0.08169407
+numeric__tenure_risk_score,0.074588425
+categorical__InternetService_DSL,0.06932853
+categorical__StreamingMovies_Yes,0.057015076
+numeric__SeniorCitizen,0.046962176
+categorical__Dependents_No,0.044738073
+categorical__Contract_One year,0.037216928
+categorical__PaymentMethod_Mailed check,0.03471022
+categorical__StreamingTV_Yes,0.0337883
+categorical__gender_Female,0.032618076
+categorical__StreamingTV_No,0.031532716
+categorical__PaperlessBilling_Yes,0.029405532
+categorical__InternetService_No,0.028316334
+numeric__service_adoption_count,0.026308225
+categorical__Partner_No,0.025900725
+categorical__PaymentMethod_Credit card (automatic),0.024795452
+categorical__PhoneService_No,0.024357531
+categorical__StreamingMovies_No,0.022726733
+categorical__PaymentMethod_Bank transfer (automatic),0.020865098
+categorical__MultipleLines_Yes,0.019839829
+categorical__Contract_Month-to-month,0.018864797
+categorical__TechSupport_Yes,0.018632276
+categorical__Contract_Two year,0.016927617
+categorical__Dependents_Yes,0.013780995
+categorical__DeviceProtection_Yes,0.01132126
+categorical__OnlineSecurity_Yes,0.010688434
+numeric__service_adoption_score,0.009751548
+categorical__OnlineBackup_Yes,0.009591768
+categorical__DeviceProtection_No,0.0071547194
+categorical__PhoneService_Yes,0.0068357633
+categorical__gender_Male,0.0064919586
+categorical__OnlineSecurity_No internet service,0.004715208
+categorical__Partner_Yes,0.0013262865
+numeric__is_new_customer,0.0
+categorical__OnlineBackup_No internet service,0.0
+categorical__MultipleLines_No phone service,0.0
+categorical__TechSupport_No internet service,0.0
+categorical__DeviceProtection_No internet service,0.0
+categorical__StreamingMovies_No internet service,0.0
+categorical__StreamingTV_No internet service,0.0
